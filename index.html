@@ -76,6 +76,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cc-what{font-size:15px;color:var(--soft)}
 .cc-addr{font-size:13px;color:var(--mid);letter-spacing:.06em}
 .cc-text .btn{align-self:flex-start;margin-top:auto}
+.cc-text .btn.solid{min-height:0;padding:10px 16px 10px 18px;font-size:11px;letter-spacing:.24em;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.35);color:var(--fg);gap:12px;transition:background .2s,color .2s,border-color .2s}
+.cc-text .btn.solid::after{content:"→";font-weight:400;letter-spacing:0;transition:transform .2s}
+.centro-card:hover .cc-text .btn.solid{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.centro-card:hover .cc-text .btn.solid::after{transform:translateX(3px)}
 .cc-addr{margin-bottom:10px}
 .cc-text{container-type:inline-size}
 @media (min-width:901px){.cc-name{white-space:nowrap;font-size:min(21px,3.6cqi)}}
@@ -416,7 +420,7 @@ SN.forEach(function(o,i){var p=document.createElementNS(NS,'path');p.setAttribut
 function ease(x){x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)}
 function render(t){sv.style.transform='scale('+(1.12-0.12*ease(t/2.4))+')';SP.forEach(function(s){var q=Math.max(0,Math.min(1,(t-s[2])/s[3]));s[0].style.strokeDashoffset=s[1]*(1-(1-Math.pow(1-q,2)));});sf.setAttribute('opacity',Math.max(0,Math.min(1,(t-1.7)/0.5)));}
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){render(3.5);return;}
-var CY=12,K=1.8,t0=null,on=true;function f(ts){if(t0===null)t0=ts;var t=((ts-t0)/1000)%CY;render(Math.max(0,t-0.6)/K);sv.style.opacity=t>10.4?Math.max(0,1-(t-10.4)/1.2):1;if(on)requestAnimationFrame(f);else t0=null;}render(0);if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(f);}else if(!v){on=false;}}).observe(sv.parentNode);}requestAnimationFrame(f);})();
+var CY=6,K=0.9,t0=null,on=true;function f(ts){if(t0===null)t0=ts;var t=((ts-t0)/1000)%CY;render(Math.max(0,t-0.3)/K);sv.style.opacity=t>5.2?Math.max(0,1-(t-5.2)/0.6):1;if(on)requestAnimationFrame(f);else t0=null;}render(0);if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;requestAnimationFrame(f);}else if(!v){on=false;}}).observe(sv.parentNode);}requestAnimationFrame(f);})();
 </script>
 </body>
 </html>
