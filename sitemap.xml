@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://haire-web-lime.vercel.app/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://haire-web-lime.vercel.app/img/haire-salon-unisex-juan-florez.webp</image:loc></image:image>
+    <image:image><image:loc>https://haire-web-lime.vercel.app/img/haire-arteixo.webp</image:loc></image:image>
+    <image:image><image:loc>https://haire-web-lime.vercel.app/img/peinados.webp</image:loc></image:image>
+    <image:image><image:loc>https://haire-web-lime.vercel.app/img/facial.webp</image:loc></image:image>
+  </url>
+</urlset>
